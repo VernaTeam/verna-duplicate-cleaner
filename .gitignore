@@ -26,3 +26,6 @@ HANDOFF.md
 .idea/
 Thumbs.db
 desktop.ini
+
+# Internal design notes, kept on disk only.
+docs/plans/
